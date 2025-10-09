@@ -1,0 +1,415 @@
+{
+  "AMD 7520U": {
+    "Processor": "AMD Ryzen 5 7520U",
+    "TDP": 15,
+    "Performance Points": 3821,
+    "Energy Points": 255,
+    "Percentile": 22
+  },
+  "AMD 7530U": {
+    "Processor": "AMD Ryzen 5 7530U",
+    "TDP": 45,
+    "Performance Points": 4820,
+    "Energy Points": 107,
+    "Percentile": 14
+  },
+  "AMD 8540U": {
+    "Processor": "AMD Ryzen 5 8540U",
+    "TDP": 28,
+    "Performance Points": 7632,
+    "Energy Points": 273,
+    "Percentile": 26
+  },
+  "AMD 8640HS": {
+    "Processor": "AMD Ryzen 5 8640HS",
+    "TDP": 28,
+    "Performance Points": 9060,
+    "Energy Points": 324,
+    "Percentile": 38
+  },
+  "AMD 7730U": {
+    "Processor": "AMD Ryzen 7 7730U",
+    "TDP": 15,
+    "Performance Points": 7573,
+    "Energy Points": 505,
+    "Percentile": 64
+  },
+  "AMD 8840HS": {
+    "Processor": "AMD Ryzen 7 8840HS",
+    "TDP": 28,
+    "Performance Points": 9897,
+    "Energy Points": 353,
+    "Percentile": 45
+  },
+  "AMD 8840U": {
+    "Processor": "AMD Ryzen 7 8840U",
+    "TDP": 28,
+    "Performance Points": 9258,
+    "Energy Points": 331,
+    "Percentile": 40
+  },
+  "Intel N5100": {
+    "Processor": "Intel Celeron N5100",
+    "TDP": 6,
+    "Performance Points": 1788,
+    "Energy Points": 298,
+    "Percentile": 29
+  },
+  "Intel 120U": {
+    "Processor": "Intel Core 5 120U",
+    "TDP": 15,
+    "Performance Points": 8576,
+    "Energy Points": 572,
+    "Percentile": 86
+  },
+  "Intel 150U": {
+    "Processor": "Intel Core 7 150U",
+    "TDP": 15,
+    "Performance Points": 7987,
+    "Energy Points": 532,
+    "Percentile": 74
+  },
+  "Intel 1210U": {
+    "Processor": "Intel Core i3-1210U",
+    "TDP": 9,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Intel 1215U": {
+    "Processor": "Intel Core i3-1215U",
+    "TDP": 15,
+    "Performance Points": 5258.5,
+    "Energy Points": 351,
+    "Percentile": 41
+  },
+  "Intel 1315U": {
+    "Processor": "Intel Core i3-1315U",
+    "TDP": 15,
+    "Performance Points": 5350,
+    "Energy Points": 357,
+    "Percentile": 47
+  },
+  "Intel 1235U": {
+    "Processor": "Intel Core i5-1235U",
+    "TDP": 15,
+    "Performance Points": 6084.5,
+    "Energy Points": 406,
+    "Percentile": 57
+  },
+  "Intel 1240U": {
+    "Processor": "Intel Core i5-1240U",
+    "TDP": 9,
+    "Performance Points": 7066,
+    "Energy Points": 785,
+    "Percentile": 93
+  },
+  "Intel 1334U": {
+    "Processor": "Intel Core i5-1334U",
+    "TDP": 15,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Intel 1335U": {
+    "Processor": "Intel Core i5-1335U",
+    "TDP": 15,
+    "Performance Points": 7856,
+    "Energy Points": 524,
+    "Percentile": 69
+  },
+  "Intel 13450HX": {
+    "Processor": "Intel Core i5-13450HX",
+    "TDP": 55,
+    "Performance Points": 12005,
+    "Energy Points": 218,
+    "Percentile": 17
+  },
+  "Intel 1345U": {
+    "Processor": "Intel Core i5-1345U",
+    "TDP": 15,
+    "Performance Points": 7738,
+    "Energy Points": 516,
+    "Percentile": 66
+  },
+  "Intel 1350P": {
+    "Processor": "Intel Core i5-1350P",
+    "TDP": 28,
+    "Performance Points": 8585,
+    "Energy Points": 307,
+    "Percentile": 34
+  },
+  "Intel 13600HX": {
+    "Processor": "Intel Core i5-13600HX",
+    "TDP": 55,
+    "Performance Points": 15135,
+    "Energy Points": 275,
+    "Percentile": 28
+  },
+  "Intel 1255U": {
+    "Processor": "Intel Core i7-1255U",
+    "TDP": 15,
+    "Performance Points": 7947.5,
+    "Energy Points": 530,
+    "Percentile": 72
+  },
+  "Intel 1260U": {
+    "Processor": "Intel Core i7-1260U",
+    "TDP": 9,
+    "Performance Points": 7258,
+    "Energy Points": 806,
+    "Percentile": 95
+  },
+  "Intel 1265U": {
+    "Processor": "Intel Core i7-1265U",
+    "TDP": 15,
+    "Performance Points": 8127,
+    "Energy Points": 542,
+    "Percentile": 78
+  },
+  "Intel 1355U": {
+    "Processor": "Intel Core i7-1355U",
+    "TDP": 15,
+    "Performance Points": 8058,
+    "Energy Points": 537,
+    "Percentile": 76
+  },
+  "Intel 13620H": {
+    "Processor": "Intel Core i7-13620H",
+    "TDP": 45,
+    "Performance Points": 11430,
+    "Energy Points": 254,
+    "Percentile": 21
+  },
+  "Intel 13650HX": {
+    "Processor": "Intel Core i7-13650HX",
+    "TDP": 55,
+    "Performance Points": 13729.5,
+    "Energy Points": 250,
+    "Percentile": 19
+  },
+  "Intel 1365U": {
+    "Processor": "Intel Core i7-1365U",
+    "TDP": 15,
+    "Performance Points": 8605.5,
+    "Energy Points": 574,
+    "Percentile": 90
+  },
+  "Intel 1370P": {
+    "Processor": "Intel Core i7-1370P",
+    "TDP": 28,
+    "Performance Points": 11048.5,
+    "Energy Points": 395,
+    "Percentile": 55
+  },
+  "Intel 13850HX": {
+    "Processor": "Intel Core i7-13850HX",
+    "TDP": 55,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Intel 14650HX": {
+    "Processor": "Intel Core i7-14650HX",
+    "TDP": 55,
+    "Performance Points": 16810,
+    "Energy Points": 306,
+    "Percentile": 33
+  },
+  "Intel 14700HX": {
+    "Processor": "Intel Core i7-14700HX",
+    "TDP": 55,
+    "Performance Points": 20002,
+    "Energy Points": 364,
+    "Percentile": 50
+  },
+  "Intel 13900HX": {
+    "Processor": "Intel Core i9-13900HX",
+    "TDP": 55,
+    "Performance Points": 19982,
+    "Energy Points": 363,
+    "Percentile": 48
+  },
+  "Intel 13950HX": {
+    "Processor": "Intel Core i9-13950HX",
+    "TDP": 55,
+    "Performance Points": 20036,
+    "Energy Points": 364,
+    "Percentile": 50
+  },
+  "Intel 14900HX": {
+    "Processor": "Intel Core i9-14900HX",
+    "TDP": 28,
+    "Performance Points": 10542,
+    "Energy Points": 377,
+    "Percentile": 53
+  },
+  "Intel 125H": {
+    "Processor": "Intel Core Ultra 5 125H",
+    "TDP": 15,
+    "Performance Points": 8267,
+    "Energy Points": 551,
+    "Percentile": 79
+  },
+  "Intel 125U": {
+    "Processor": "Intel Core Ultra 5 125U",
+    "TDP": 9,
+    "Performance Points": 7569,
+    "Energy Points": 841,
+    "Percentile": 98
+  },
+  "Intel 134U": {
+    "Processor": "Intel Core Ultra 5 134U",
+    "TDP": 28,
+    "Performance Points": 9814,
+    "Energy Points": 351,
+    "Percentile": 41
+  },
+  "Intel 135H": {
+    "Processor": "Intel Core Ultra 5 135H",
+    "TDP": 15,
+    "Performance Points": 8533,
+    "Energy Points": 569,
+    "Percentile": 83
+  },
+  "Intel 135U": {
+    "Processor": "Intel Core Ultra 5 135U",
+    "TDP": 17,
+    "Performance Points": 8899,
+    "Energy Points": 523,
+    "Percentile": 67
+  },
+  "Intel 226V": {
+    "Processor": "Intel Core Ultra 5 226V",
+    "TDP": 17,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Intel 236V": {
+    "Processor": "Intel Core Ultra 5 236V",
+    "TDP": 17,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Intel 238V": {
+    "Processor": "Intel Core Ultra 5 238V",
+    "TDP": 28,
+    "Performance Points": 12178,
+    "Energy Points": 435,
+    "Percentile": 60
+  },
+  "Intel 155H": {
+    "Processor": "Intel Core Ultra 7 155H",
+    "TDP": 15,
+    "Performance Points": 7926.5,
+    "Energy Points": 528,
+    "Percentile": 71
+  },
+  "Intel 155U": {
+    "Processor": "Intel Core Ultra 7 155U",
+    "TDP": 9,
+    "Performance Points": 7503,
+    "Energy Points": 834,
+    "Percentile": 97
+  },
+  "Intel 164U": {
+    "Processor": "Intel Core Ultra 7 164U",
+    "TDP": 28,
+    "Performance Points": 12051.5,
+    "Energy Points": 430,
+    "Percentile": 59
+  },
+  "Intel 165H": {
+    "Processor": "Intel Core Ultra 7 165H",
+    "TDP": 15,
+    "Performance Points": 8577,
+    "Energy Points": 572,
+    "Percentile": 86
+  },
+  "Intel 165U": {
+    "Processor": "Intel Core Ultra 7 165U",
+    "TDP": 17,
+    "Performance Points": 9460,
+    "Energy Points": 556,
+    "Percentile": 81
+  },
+  "Intel 256V": {
+    "Processor": "Intel Core Ultra 7 256V",
+    "TDP": 17,
+    "Performance Points": 9665.5,
+    "Energy Points": 569,
+    "Percentile": 83
+  },
+  "Intel 258V": {
+    "Processor": "Intel Core Ultra 7 258V",
+    "TDP": 17,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Intel 266V": {
+    "Processor": "Intel Core Ultra 7 266V",
+    "TDP": 17,
+    "Performance Points": 9766,
+    "Energy Points": 574,
+    "Percentile": 90
+  },
+  "Intel 268V": {
+    "Processor": "Intel Core Ultra 7 268V",
+    "TDP": 45,
+    "Performance Points": 13566,
+    "Energy Points": 301,
+    "Percentile": 31
+  },
+  "Intel 185H": {
+    "Processor": "Intel Core Ultra 9 185H",
+    "TDP": 30,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Intel 288V": {
+    "Processor": "Intel Core Ultra 9 288V",
+    "TDP": 55,
+    "Performance Points": 17691,
+    "Energy Points": 322,
+    "Percentile": 36
+  },
+  "Intel N100": {
+    "Processor": "Intel Processor N100",
+    "TDP": 6,
+    "Performance Points": 1540,
+    "Energy Points": 257,
+    "Percentile": 24
+  },
+  "Intel N200": {
+    "Processor": "Intel Processor N200",
+    "TDP": 6,
+    "Performance Points": 2829,
+    "Energy Points": 472,
+    "Percentile": 62
+  },
+  "Snapdragon X1P-42-100": {
+    "Processor": "Snapdragon X Plus X1P-42-100",
+    "TDP": 30,
+    "Performance Points": 5350.5,
+    "Energy Points": 178,
+    "Percentile": 16
+  },
+  "Snapdragon X1P-64-100": {
+    "Processor": "Snapdragon X Plus X1P-64-100",
+    "TDP": 30,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  },
+  "Snapdragon X1E-80-100": {
+    "Processor": "Snapdragon X Elite X1E-80-100",
+    "TDP": 30,
+    "Performance Points": "",
+    "Energy Points": 0,
+    "Percentile": 0
+  }
+}
