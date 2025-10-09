@@ -1,0 +1,84 @@
+.tabsParentElement{
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tabs {
+  display: flex;
+  background-color: var(--primary-color);
+  align-items: center;
+  border-radius: 1cm;
+  justify-content: center;
+  width: 100%; 
+  margin: 0 auto;
+}
+
+.tabsTitle{
+  font-size: 18px;
+  font-weight: 640;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 6px;
+  margin-top: 25px;
+}
+  
+.tab {
+  padding: 10px 20px;
+  cursor: pointer;
+  color: var(--text-light);
+  background-color: var(--secondary-color);
+  margin: 8px;
+  border-radius: 1cm;
+  width: 40%;
+  flex-grow: 1;
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.tab.active {
+  background-color: var(--text-light);
+  color: var(--primary-color);
+}
+
+.tab:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tab-content {
+  width: 100%;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.infoButton {
+  top: 0;
+  right: 0;
+  transform: translate(50%, 100%);
+  position:relative;
+}
+
+.one{
+  z-index: 3;
+}
+
+.two{
+  z-index: 2;
+}
+
+.three{
+  z-index: 1;
+}
+
+.fyi, .no-scores{
+  font-size: 14px;
+}
+
+.fyi-box{
+  padding: 0 40px;
+}
+
+.first-score{
+  margin-top: 15px;
+}

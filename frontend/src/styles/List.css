@@ -1,0 +1,55 @@
+.featuresTitle {
+    font-size: 18px;
+    font-weight: 640;
+    text-align: center;
+    width: 100%;
+  }
+
+  .features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center; 
+    align-items: center; 
+    margin: 0 auto;
+    max-width: 90%;
+    text-align: center;
+  }
+
+.likedFeature, .dislikedFeature, .neutralFeature {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    border-radius: 1cm;
+    font-size: 12px;
+    height: 16px;
+    width: fit-content;
+    padding: 8px 12px;  
+    word-wrap: break-word;
+    font-weight: bold;
+    transition: all 0.3s ease;  
+    margin-right: 2px;
+    margin-bottom: 2px;
+}
+  
+.likedFeature{
+    background-color: #436F00;
+    color: var(--bg-light);
+}
+  
+.dislikedFeature{
+    background-color: var(--bg-danger);
+    color: #FFECEE;
+}
+  
+.neutralFeature{
+    background-color: var(--bg-warning);
+    color: #FFEED2;
+}
+  
+.icon{
+    width: 12px;
+    height: 12px;
+    margin-right: 5px;
+    padding: 5px;
+}
